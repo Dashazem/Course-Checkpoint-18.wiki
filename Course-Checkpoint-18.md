@@ -23,7 +23,21 @@ El **Scroll Infinito** es una técnica de diseño web que permite cargar más co
 
 ### Cuándo y Por qué se utiliza:
 
-Se utiliza en proyectos donde el contenido es extenso con gran cantidad de información y donde los usuarios tienden a explorar sin un objetivo específico, como en **Redes Sociales**: Aplicaciones como Instagram o Twitter utilizan scroll infinito para cargar publicaciones adicionales a medida que el usuario se desplaza. Esto permite una experiencia fluida y continua; **Plataformas de Noticias**: Sitios web de noticias que muestran artículos pueden usar scroll infinito para cargar más artículos a medida que el lector navega; **E-commerce**: Tiendas en línea que muestran productos pueden implementar scroll infinito para cargar más productos cuando el usuario llega al final de la página; **Galerías de Imágenes o Videos**: Aplicaciones que muestran contenido visual, como álbumes de fotos o listas de videos (por ejemplo, YouTube), pueden emplear scroll infinito para cargar más contenido sin recargar la página; **Blogs**: Blogs donde se listan múltiples artículos pueden usar scroll infinito para que los lectores sigan explorando más contenido sin tener que hacer clic en páginas adicionales; **Foros y Comunidades**: Plataformas de discusión o foros pueden usar scroll infinito para cargar más hilos o respuestas a medida que el usuario navega; **Aplicaciones de Datos**: Interfaces que muestran listas largas de datos, como contactos, mensajes o registros, pueden utilizar scroll infinito para una carga más eficiente.
+Se utiliza en proyectos donde el contenido es extenso con gran cantidad de información y donde los usuarios tienden a explorar sin un objetivo específico, como en
+ 
+**Redes Sociales**: Aplicaciones como Instagram o Twitter utilizan scroll infinito para cargar publicaciones adicionales a medida que el usuario se desplaza. Esto permite una experiencia fluida y continua.
+
+**Plataformas de Noticias**: Sitios web de noticias que muestran artículos pueden usar scroll infinito para cargar más artículos a medida que el lector navega. 
+
+**E-commerce**: Tiendas en línea que muestran productos pueden implementar scroll infinito para cargar más productos cuando el usuario llega al final de la página.
+
+**Galerías de Imágenes o Videos**: Aplicaciones que muestran contenido visual, como álbumes de fotos o listas de videos (por ejemplo, YouTube), pueden emplear scroll infinito para cargar más contenido sin recargar la página.
+
+**Blogs**: Blogs donde se listan múltiples artículos pueden usar scroll infinito para que los lectores sigan explorando más contenido sin tener que hacer clic en páginas adicionales.
+
+**Foros y Comunidades**: Plataformas de discusión o foros pueden usar scroll infinito para cargar más hilos o respuestas a medida que el usuario navega.
+ 
+**Aplicaciones de Datos**: Interfaces que muestran listas largas de datos, como contactos, mensajes o registros, pueden utilizar scroll infinito para una carga más eficiente.
 
 
 > Por ejemplo, en un sitio-web de noticias donde los usuarios están leyendo artículos: Si cada vez que alcanzan el final de la página deben hacer clic para cargar más contenido, es posible que se frustren y se vayan. En cambio, si implemento Scroll Infinito, a medida que un usuario se desplaza hacia abajo, los artículos se irán cargando automáticamente. Esto evitará la interrupción en la experiencia del usuario y mantendrá su atención en el contenido. A nivel de código, esto puede optimizarse utilizando técnicas de paginación pero cargando los datos a demanda, lo que reduce la carga inicial y mejora los tiempos de respuesta de la página. El Scroll Infinito no solo mejora los tiempos de carga y la eficiencia del sitio web, sino que también optimiza la experiencia del usuario, manteniéndolos más comprometidos y haciendo que la navegación sea más agradable.
